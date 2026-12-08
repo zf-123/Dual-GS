@@ -1,0 +1,39 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# Build
+build/
+dist/
+*.so
+*.o
+*.a
+
+# Temporary and backup files
+*.log
+*.tmp
+*.bak
+*.bak_*
+
+# Training outputs
+output/
+outputs/
+logs/
+runs/
+tensorboard/
+
+# Datasets
+datasets/
+data/
+
+# Environment
+.venv/
+venv/
+.env
+.DS_Store

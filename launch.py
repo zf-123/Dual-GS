@@ -1,11 +1,3 @@
-# 2024.4.29
-# Author Mulin Yu
-# The office code of GSDF
-# The rendering branch is implemented based on Scaffold-GS: https://github.com/city-super/Scaffold-GS
-# The reconstruction branch is implemented based on Instant-NSR: https://github.com/bennyguo/instant-nsr-pl
-# The normal calculation code is grabbed from Gaussian-Pro: https://github.com/kcheng1021/GaussianPro
-# The curvature calculation code is grabbed from PermutoSDF: https://github.com/RaduAlexandru/permuto_sdf
-
 import sys
 import argparse
 import os
